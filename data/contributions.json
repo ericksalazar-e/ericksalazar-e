@@ -1,6 +1,6 @@
 {
   "username": "ericksalazar-e",
-  "fetched": "2026-12-30",
+  "fetched": "2026-12-31",
   "days": [
     {
       "date": "2025-12-28",
@@ -1839,12 +1839,17 @@
     },
     {
       "date": "2026-12-30",
+      "level": 2,
+      "count": 5
+    },
+    {
+      "date": "2026-12-31",
       "level": 0,
       "count": 0
     }
   ],
-  "total": 470,
-  "current_streak": 15,
+  "total": 475,
+  "current_streak": 16,
   "longest_streak": 37,
   "best_day": {
     "date": "2026-07-22",
